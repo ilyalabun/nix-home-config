@@ -1,0 +1,4 @@
+[submodule "dotfiles/nvim"]
+	path = dotfiles/nvim
+	url = git@github.com:ilyalabun/nvim-config.git
+	branch = main

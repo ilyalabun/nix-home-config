@@ -1,0 +1,4 @@
+Host github.com
+    PreferredAuthentications publickey
+    IdentityFile /home/ilabun/.ssh/github
+
